@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GTM AI Maturity Map</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f6f7fb;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #2563eb;
+        --accent-soft: #dbeafe;
+        --border: #e2e8f0;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: "Inter", system-ui, -apple-system, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+      header {
+        padding: 48px 24px 24px;
+        text-align: center;
+      }
+      header h1 {
+        margin: 0 0 12px;
+        font-size: clamp(2rem, 2.5vw + 1rem, 3rem);
+      }
+      header p {
+        margin: 0 auto;
+        max-width: 720px;
+        color: var(--muted);
+        font-size: 1.1rem;
+      }
+      main {
+        max-width: 1100px;
+        margin: 0 auto 64px;
+        padding: 0 24px 64px;
+        display: grid;
+        gap: 32px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 24px;
+        box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+      }
+      .card h2 {
+        margin-top: 0;
+        font-size: 1.4rem;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 12px;
+        border-radius: 999px;
+        background: var(--accent-soft);
+        color: var(--accent);
+        font-weight: 600;
+        font-size: 0.9rem;
+      }
+      .levels {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 16px;
+      }
+      .level {
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 16px;
+        background: #f8fafc;
+      }
+      .level h3 {
+        margin-top: 0;
+        font-size: 1rem;
+      }
+      .dimensions {
+        display: grid;
+        gap: 16px;
+      }
+      .dimension {
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 16px;
+        background: #ffffff;
+      }
+      .dimension h3 {
+        margin-top: 0;
+        font-size: 1.1rem;
+      }
+      .dimension ul {
+        margin: 0;
+        padding-left: 18px;
+        color: var(--muted);
+      }
+      .scorecard {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      .scorecard th,
+      .scorecard td {
+        padding: 10px;
+        border: 1px solid var(--border);
+        text-align: left;
+      }
+      .scorecard th {
+        background: #f1f5f9;
+      }
+      .roadmap {
+        display: grid;
+        gap: 12px;
+      }
+      .roadmap-item {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+      }
+      .roadmap-item span {
+        display: inline-flex;
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        align-items: center;
+        justify-content: center;
+        background: var(--accent);
+        color: white;
+        font-weight: 600;
+      }
+      footer {
+        text-align: center;
+        color: var(--muted);
+        padding: 24px;
+      }
+      @media (max-width: 720px) {
+        header {
+          padding: 32px 20px 20px;
+        }
+        .card {
+          padding: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="badge">GTM AI Maturity Map</div>
+      <h1>See where your revenue org stands on the AI journey</h1>
+      <p>
+        Assess your current maturity across the full GTM motion, pinpoint the
+        highest-impact gaps, and prioritize the next 90 days of AI initiatives.
+      </p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Maturity levels</h2>
+        <div class="levels">
+          <div class="level">
+            <h3>1. Ad Hoc</h3>
+            <p>Isolated experimentation with anecdotal, non-repeatable value.</p>
+          </div>
+          <div class="level">
+            <h3>2. Foundational</h3>
+            <p>Basic data hygiene, tooling, and a few repeatable AI use cases.</p>
+          </div>
+          <div class="level">
+            <h3>3. Operational</h3>
+            <p>AI workflows embedded in revenue processes and measured.</p>
+          </div>
+          <div class="level">
+            <h3>4. Strategic</h3>
+            <p>AI aligned to GTM strategy with cross-functional optimization.</p>
+          </div>
+          <div class="level">
+            <h3>5. Autonomous</h3>
+            <p>AI continuously improves revenue outcomes with oversight.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Core assessment dimensions</h2>
+        <div class="dimensions">
+          <div class="dimension">
+            <h3>Data & Measurement</h3>
+            <ul>
+              <li>Unified revenue data model</li>
+              <li>Automated pipeline health reporting</li>
+              <li>Predictive metrics (conversion, churn, expansion)</li>
+            </ul>
+          </div>
+          <div class="dimension">
+            <h3>Customer & Market Intelligence</h3>
+            <ul>
+              <li>Predictive ICP scoring and market segmentation</li>
+              <li>Integrated intent signals</li>
+              <li>AI-generated competitive insights</li>
+            </ul>
+          </div>
+          <div class="dimension">
+            <h3>Pipeline & Forecasting</h3>
+            <ul>
+              <li>AI-driven deal health scoring</li>
+              <li>Risk flags with recommended actions</li>
+              <li>Predictive forecasting by segment</li>
+            </ul>
+          </div>
+          <div class="dimension">
+            <h3>Revenue Execution</h3>
+            <ul>
+              <li>AI embedded in playbooks and coaching</li>
+              <li>Next-best-action automation</li>
+              <li>Cross-team orchestration</li>
+            </ul>
+          </div>
+          <div class="dimension">
+            <h3>Marketing & Demand Gen</h3>
+            <ul>
+              <li>Dynamic campaign optimization</li>
+              <li>High-intent account detection</li>
+              <li>Budget allocation by predicted ROI</li>
+            </ul>
+          </div>
+          <div class="dimension">
+            <h3>Enablement & Change Management</h3>
+            <ul>
+              <li>Role-specific AI training</li>
+              <li>Adoption tracking and champions</li>
+              <li>Continuous enablement loops</li>
+            </ul>
+          </div>
+          <div class="dimension">
+            <h3>Governance, Risk & Compliance</h3>
+            <ul>
+              <li>Enterprise AI risk framework</li>
+              <li>Model monitoring and audits</li>
+              <li>Automated compliance alerts</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Quick diagnostic scorecard</h2>
+        <table class="scorecard">
+          <thead>
+            <tr>
+              <th>Dimension</th>
+              <th>Current Level</th>
+              <th>Target (12 months)</th>
+              <th>Top Gaps</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Data & Measurement</td>
+              <td>2</td>
+              <td>3</td>
+              <td>Automated reporting</td>
+            </tr>
+            <tr>
+              <td>Pipeline & Forecasting</td>
+              <td>2</td>
+              <td>3</td>
+              <td>Deal health signals</td>
+            </tr>
+            <tr>
+              <td>Revenue Execution</td>
+              <td>2</td>
+              <td>3</td>
+              <td>AI playbook adoption</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card">
+        <h2>90-day roadmap</h2>
+        <div class="roadmap">
+          <div class="roadmap-item">
+            <span>1</span>
+            <div>
+              <strong>Pick 2-3 priority dimensions</strong>
+              <p>Focus on the biggest near-term revenue outcomes (pipeline, forecast, expansion).</p>
+            </div>
+          </div>
+          <div class="roadmap-item">
+            <span>2</span>
+            <div>
+              <strong>Define success metrics</strong>
+              <p>Set targets like +10% win rate or +15% forecast accuracy.</p>
+            </div>
+          </div>
+          <div class="roadmap-item">
+            <span>3</span>
+            <div>
+              <strong>Ship quick wins</strong>
+              <p>Automate reporting and deploy AI-assist workflows for reps.</p>
+            </div>
+          </div>
+          <div class="roadmap-item">
+            <span>4</span>
+            <div>
+              <strong>Scale and review monthly</strong>
+              <p>Embed AI into playbooks and tune based on performance.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      Want this as a slide deck or interactive assessment? Let me know.
+    </footer>
+  </body>
+</html>
